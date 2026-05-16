@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#cabeca {
+    color: rgb(123, 255, 0);
+    background-color: rgb(0, 0, 0);
+    margin: 0px;
+    border: 0;
+    padding: 10px 20px 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+#body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+}
+
+div {
+    margin-top: -0px;
+    color: aliceblue;
+    font-size: 30px;
+    background-color: rgba(0, 0, 0, 0.718);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+h2 {
+    margin-left: 100px;
+    margin-top: 10px;
+}
+
+input {
+    padding: 12px;
+    width: 300px;
+    margin-top: 5px;
+
+}
+
+.btn {
+    margin: 20px;
+    padding: 10px 0 10px 0;
+}
+
+#btn-lgn {
+
+    text-decoration: none;
+}
